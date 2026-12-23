@@ -1,0 +1,122 @@
+
+*** Final report ***
+Output file: flopoco.vhdl
+Combinatorial operator with approximate timings for target DummyFPGA
+|---Entity IntAdder_25_comb_uid4
+|      R: 1.240000ns
+|---Entity RightShifter16_by_max_15_comb_uid6
+|      R: 3.109231ns
+Entity FP_to_FX
+   R: 3.109231ns   ov: 1.080000ns
+
+*** Final report ***
+Output file: flopoco.vhdl
+Combinatorial operator with approximate timings for target DummyFPGA
+|---Entity Normalizer_Z_18_18_18_comb_uid4
+|      Count: 5.040000ns   R: 5.590000ns
+Entity FX_to_FP
+   O: 6.140000ns
+
+*** Final report ***
+Output file: flopoco.vhdl
+Combinatorial operator with approximate timings for target DummyFPGA
+|---Entity IntAdder_16_comb_uid5
+|      R: 1.150000ns
+|---Entity Normalizer_Z_16_16_16_comb_uid7
+|      Count: 6.190000ns   R: 6.740000ns
+Entity FX_to_FP_sup
+   O: 7.290000ns
+
+*** Final report ***
+Output file: flopoco.vhdl
+Combinatorial operator with approximate timings for target DummyFPGA
+|---Entity Normalizer_Z_16_16_16_comb_uid4
+|      Count: 5.040000ns   R: 5.590000ns
+Entity FX_to_FP
+   O: 6.140000ns
+
+*** Final report ***
+Output file: flopoco.vhdl
+Combinatorial operator with approximate timings for target DummyFPGA
+|---Entity Normalizer_Z_16_16_16_comb_uid4
+|      Count: 5.040000ns   R: 5.590000ns
+Entity FX_to_FP_normed
+   O: 6.140000ns
+
+*** Final report ***
+Output file: flopoco.vhdl
+Combinatorial operator with approximate timings for target DummyFPGA
+Entity FXSub
+   R: 0.000000ns
+
+*** Final report ***
+Output file: flopoco.vhdl
+Combinatorial operator with approximate timings for target DummyFPGA
+Entity FxMult
+   R: 0.000000ns
+msb=32
+
+*** Final report ***
+Output file: flopoco.vhdl
+Combinatorial operator with approximate timings for target DummyFPGA
+Entity Fx_resize_after_mult
+   R: 0.000000ns
+msb=30
+
+*** Final report ***
+Output file: flopoco.vhdl
+Combinatorial operator with approximate timings for target DummyFPGA
+Entity Fx_resize_after_exp
+   R: 0.000000ns
+
+*** Final report ***
+Output file: flopoco.vhdl
+Combinatorial operator with approximate timings for target DummyFPGA
+Entity FxAccum
+   R: 1.150000ns
+[1;33mWarning: [0m[0;34mFixFunctions.cpp[0m:[1;37m126[0m ([1;37minitialize()[0m): for wIn >= 17, the minimal output width is evaluated by Sollya and may be overestimated. 
+[1;33mWarning: [0m[0;34mFixFunctions.cpp[0m:[1;37m126[0m ([1;37minitialize()[0m): Unspecified wIn, the minimal output width is evaluated by Sollya and may be overestimated. 
+[1;33mWarning: [0m[0;34mFixFunctions.cpp[0m:[1;37m126[0m ([1;37minitialize()[0m): Unspecified wIn, the minimal output width is evaluated by Sollya and may be overestimated. 
+[1;33mWarning: [0m[0;34mFixFunctions.cpp[0m:[1;37m126[0m ([1;37minitialize()[0m): Unspecified wIn, the minimal output width is evaluated by Sollya and may be overestimated. 
+[1;33mWarning: [0m[0;34mFixFunctions.cpp[0m:[1;37m126[0m ([1;37minitialize()[0m): Unspecified wIn, the minimal output width is evaluated by Sollya and may be overestimated. 
+[1;33mWarning: [0m[0;34mFixFunctions.cpp[0m:[1;37m126[0m ([1;37minitialize()[0m): Unspecified wIn, the minimal output width is evaluated by Sollya and may be overestimated. 
+[1;33mWarning: [0m[0;34mFixFunctions.cpp[0m:[1;37m126[0m ([1;37minitialize()[0m): Unspecified wIn, the minimal output width is evaluated by Sollya and may be overestimated. 
+[1;33mWarning: [0m[0;34mFixFunctions.cpp[0m:[1;37m126[0m ([1;37minitialize()[0m): Unspecified wIn, the minimal output width is evaluated by Sollya and may be overestimated. 
+[1;33mWarning: [0m[0;34mFixFunctions.cpp[0m:[1;37m126[0m ([1;37minitialize()[0m): Unspecified wIn, the minimal output width is evaluated by Sollya and may be overestimated. 
+[1;33mWarning: [0m[0;34mFixFunctions.cpp[0m:[1;37m126[0m ([1;37minitialize()[0m): Unspecified wIn, the minimal output width is evaluated by Sollya and may be overestimated. 
+[1;33mWarning: [0m[0;34mFixFunctions.cpp[0m:[1;37m126[0m ([1;37minitialize()[0m): Unspecified wIn, the minimal output width is evaluated by Sollya and may be overestimated. 
+[1;33mWarning: [0m[0;34mFixFunctions.cpp[0m:[1;37m126[0m ([1;37minitialize()[0m): Unspecified wIn, the minimal output width is evaluated by Sollya and may be overestimated. 
+[1;33mWarning: [0m[0;34mFixFunctions.cpp[0m:[1;37m126[0m ([1;37minitialize()[0m): Unspecified wIn, the minimal output width is evaluated by Sollya and may be overestimated. 
+[1;33mWarning: [0m[0;34mFixFunctions.cpp[0m:[1;37m126[0m ([1;37minitialize()[0m): Unspecified wIn, the minimal output width is evaluated by Sollya and may be overestimated. 
+[1;33mWarning: [0m[0;34mFixFunctions.cpp[0m:[1;37m126[0m ([1;37minitialize()[0m): Unspecified wIn, the minimal output width is evaluated by Sollya and may be overestimated. 
+[1;33mWarning: [0m[0;34mFixFunctions.cpp[0m:[1;37m126[0m ([1;37minitialize()[0m): Unspecified wIn, the minimal output width is evaluated by Sollya and may be overestimated. 
+[1;33mWarning: [0m[0;34mFixFunctions.cpp[0m:[1;37m126[0m ([1;37minitialize()[0m): Unspecified wIn, the minimal output width is evaluated by Sollya and may be overestimated. 
+[1;33mWarning: [0m[0;34mFixFunctions.cpp[0m:[1;37m126[0m ([1;37minitialize()[0m): Unspecified wIn, the minimal output width is evaluated by Sollya and may be overestimated. 
+[1;33mWarning: [0m[0;34mFixFunctions.cpp[0m:[1;37m126[0m ([1;37minitialize()[0m): Unspecified wIn, the minimal output width is evaluated by Sollya and may be overestimated. 
+[1;37mInfo: [0m[0;34mUniformPiecewisePolyApprox.cpp[0m: Parameters of the approximation polynomials: 
+[1;37mInfo: [0m[0;34mUniformPiecewisePolyApprox.cpp[0m:   Degree=2  alpha=4    maxApproxErrorBound=3.85327e-06    common coeff LSB=-18
+[1;37mInfo: [0m[0;34mUniformPiecewisePolyApprox.cpp[0m:   Coeff 0:  signedMSB =  0, constant sign +   => stored size = 18 bits
+[1;37mInfo: [0m[0;34mUniformPiecewisePolyApprox.cpp[0m:   Coeff 1:  signedMSB = -5, constant sign -   => stored size = 13 bits
+[1;37mInfo: [0m[0;34mUniformPiecewisePolyApprox.cpp[0m:   Coeff 2:  signedMSB =-11, constant sign +   => stored size =  7 bits
+[1;37mInfo: [0m[0;34mFixFunctionByPiecewisePoly.cpp[0m: Size of the polynomial coeff table: 2^4 x 38 bits
+[1;37mInfo: [0m[0;34mFixHorner.cpp[0m: Architecture parameters:
+[1;37mInfo: [0m[0;34mFixHorner.cpp[0m:   Horner step 1: YLSB= -5   SSgn=-1 SMSB= -5 SLSB=-17	 Mult size 6x7
+[1;37mInfo: [0m[0;34mFixHorner.cpp[0m:   Horner step 0: YLSB= -5   SSgn= 1 SMSB=  1 SLSB=-17	 Mult size 6x13
+
+*** Final report ***
+Output file: flopoco.vhdl
+Combinatorial operator with approximate timings for target DummyFPGA
+Entity coeffTable_comb_uid4
+   Y: 0.550000ns
+|---Entity coeffTable_comb_uid4
+|      Y: 0.550000ns
+|---Entity FixHornerEvaluator_comb_uid6
+|      R: 0.550000ns
+Entity exp_approx
+   Y: 0.550000ns
+
+*** Final report ***
+Output file: flopoco.vhdl
+Combinatorial operator with approximate timings for target DummyFPGA
+Entity exp_mult
+   R: 0.000000ns
