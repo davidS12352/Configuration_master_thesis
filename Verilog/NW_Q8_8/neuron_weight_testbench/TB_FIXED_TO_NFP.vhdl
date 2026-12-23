@@ -113,8 +113,8 @@ begin
 end architecture;
 
 --------------------------------------------------------------------------------
---                                FX_to_FP_sup
---                     (Fix2FP_S_M10_5_to_7_22_comb_uid2)
+--                              TB_FIXED_TO_NFP
+--                     (Fix2FP_S_M8_7_to_8_23_comb_uid2)
 -- VHDL generated for DummyFPGA @ 0MHz
 -- This operator is part of the Infinite Virtual Library FloPoCoLib
 -- All rights reserved 
@@ -136,12 +136,12 @@ library std;
 use std.textio.all;
 library work;
 
-entity FX_to_FP_sup is
+entity TB_FIXED_TO_NFP is
     port (I : in  std_logic_vector(15 downto 0);
-          O : out  std_logic_vector(7+22+2 downto 0)   );
+          O : out  std_logic_vector(8+23+2 downto 0)   );
 end entity;
 
-architecture arch of FX_to_FP_sup is
+architecture arch of TB_FIXED_TO_NFP is
    component IntAdder_16_comb_uid5 is
       port ( X : in  std_logic_vector(15 downto 0);
              Y : in  std_logic_vector(15 downto 0);
@@ -175,25 +175,25 @@ signal mantissa :  std_logic_vector(15 downto 0);
    -- timing of mantissa: 6.740000ns
 signal sticky :  std_logic;
    -- timing of sticky: 0.000000ns
-signal lzcP :  std_logic_vector(6 downto 0);
+signal lzcP :  std_logic_vector(7 downto 0);
    -- timing of lzcP: 6.190000ns
 signal zero :  std_logic;
    -- timing of zero: 6.740000ns
-signal exponentCorrection :  std_logic_vector(6 downto 0);
+signal exponentCorrection :  std_logic_vector(7 downto 0);
    -- timing of exponentCorrection: 0.000000ns
-signal exponentField :  std_logic_vector(6 downto 0);
-   -- timing of exponentField: 7.250000ns
-signal MSB2Signal :  std_logic_vector(6 downto 0);
+signal exponentField :  std_logic_vector(7 downto 0);
+   -- timing of exponentField: 7.260000ns
+signal MSB2Signal :  std_logic_vector(7 downto 0);
    -- timing of MSB2Signal: 0.000000ns
-signal fractionField :  std_logic_vector(21 downto 0);
+signal fractionField :  std_logic_vector(22 downto 0);
    -- timing of fractionField: 6.740000ns
-signal finalExpFrac :  std_logic_vector(28 downto 0);
-   -- timing of finalExpFrac: 7.250000ns
+signal finalExpFrac :  std_logic_vector(30 downto 0);
+   -- timing of finalExpFrac: 7.260000ns
 signal finalOverflow :  std_logic;
    -- timing of finalOverflow: 0.000000ns
 signal exc :  std_logic_vector(1 downto 0);
    -- timing of exc: 7.290000ns
-signal result :  std_logic_vector(31 downto 0);
+signal result :  std_logic_vector(33 downto 0);
    -- timing of result: 7.290000ns
 begin
    sign <= I(15);
@@ -212,12 +212,12 @@ begin
                  Count => lzc,
                  R => mantissa);
    sticky <= sticky1;
-   lzcP <= "00"& lzc ;
+   lzcP <= "000"& lzc ;
    zero <= '1' when lzc >= CONV_STD_LOGIC_VECTOR(16,5)   else '0';
-   exponentCorrection <= CONV_STD_LOGIC_VECTOR(68,7);
+   exponentCorrection <= CONV_STD_LOGIC_VECTOR(134,8);
    exponentField <= exponentCorrection-lzcP;
-   MSB2Signal<=CONV_STD_LOGIC_VECTOR(4,7);
-   fractionField <= mantissa(14 downto 0) & "0000000";
+   MSB2Signal<=CONV_STD_LOGIC_VECTOR(6,8);
+   fractionField <= mantissa(14 downto 0) & "00000000";
    finalExpFrac <= exponentField & fractionField;
    finalOverflow <= overflow1;
    exc <=  "10" when finalOverflow='1' else "00" when zero='1' else "01";

@@ -1,6 +1,6 @@
 --------------------------------------------------------------------------------
 --                      InputIEEE_8_23_to_8_23_comb_uid2
--- VHDL generated for Kintex7 @ 0MHz
+-- VHDL generated for DummyFPGA @ 0MHz
 -- This operator is part of the Infinite Virtual Library FloPoCoLib
 -- All rights reserved 
 -- Authors: Florent de Dinechin (2008)

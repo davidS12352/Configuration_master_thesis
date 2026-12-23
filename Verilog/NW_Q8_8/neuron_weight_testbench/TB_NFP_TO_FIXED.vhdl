@@ -90,8 +90,8 @@ begin
 end architecture;
 
 --------------------------------------------------------------------------------
---                                  FP_to_FX
---                      (FP2Fix_8_23_5_M10_T_comb_uid2)
+--                              TB_NFP_TO_FIXED
+--                       (FP2Fix_8_23_7_M8_T_comb_uid2)
 -- VHDL generated for DummyFPGA @ 0MHz
 -- This operator is part of the Infinite Virtual Library FloPoCoLib
 -- All rights reserved 
@@ -113,13 +113,13 @@ library std;
 use std.textio.all;
 library work;
 
-entity FP_to_FX is
+entity TB_NFP_TO_FIXED is
     port (X : in  std_logic_vector(8+23+2 downto 0);
           R : out  std_logic_vector(15 downto 0);
           ov : out  std_logic   );
 end entity;
 
-architecture arch of FP_to_FX is
+architecture arch of TB_NFP_TO_FIXED is
    component IntAdder_25_comb_uid4 is
       port ( X : in  std_logic_vector(24 downto 0);
              Y : in  std_logic_vector(24 downto 0);
@@ -180,11 +180,11 @@ begin
                  X => xoredMantissa,
                  Y => bigZero,
                  R => signedMantissa);
-   shiftVal <= "010000011"- ('0'&exponentField); -- shift right
+   shiftVal <= "010000101"- ('0'&exponentField); -- shift right
    overflow <= shiftVal(8); --sign bit
    underflow <= '1' when signed(shiftVal) > 15 else '0'; 
    shiftValShort <= "1111" when (underflow or zero)='1' else shiftVal(3 downto 0);
-   minusTwoToMSB <= '1'  when X(33 downto 0)="0111000010000000000000000000000000" else '0'; -- -2^MSB
+   minusTwoToMSB <= '1'  when X(33 downto 0)="0111000011000000000000000000000000" else '0'; -- -2^MSB
    truncatedSignedMantissa <= signedMantissa(24 downto 9);
    FXP_shifter: RightShifter16_by_max_15_comb_uid6
       port map ( S => shiftValShort,
