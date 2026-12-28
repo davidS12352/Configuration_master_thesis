@@ -56,6 +56,7 @@ module neuron_gains #(
         .R(wji_modified_out)
     );
 
+
     reg wji_stored_valid;
     assign wji_modified_out_valid = gain_stored_valid;
 
