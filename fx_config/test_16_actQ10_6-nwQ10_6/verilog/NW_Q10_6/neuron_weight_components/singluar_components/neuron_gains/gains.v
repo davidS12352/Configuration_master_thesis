@@ -25,7 +25,7 @@ module neuron_gains #(
     /* Registers, for the pipeline stages */
     reg [15:0] gain_stored;
     reg        gain_stored_valid;
-
+     reg [15:0] wji_stored;
 
     wire [15:0] gain_negative;
     Fx_gain_add NEG_GAIN (
@@ -57,8 +57,6 @@ module neuron_gains #(
 
 
 
-  
-    reg [15:0] wji_stored;
     reg wji_stored_valid;
     assign wji_modified_out_valid = gain_stored_valid;
 
