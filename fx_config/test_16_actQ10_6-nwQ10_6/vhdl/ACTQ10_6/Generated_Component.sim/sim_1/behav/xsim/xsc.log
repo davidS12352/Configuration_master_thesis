@@ -1,0 +1,6 @@
+Multi-threading is on. Using 14 slave threads.
+
+Linking with command:
+/tools/Xilinx/Vivado/2023.2/lib/lnx64.o/../../tps/lnx64/gcc-9.3.0/bin/g++ -Wa,-W  -O -fPIC  -m64  -shared  -o "libdpi.so" xsim.dir/xil_defaultlib/xsc/*.o     -L/tools/Xilinx/Vivado/2023.2/lib/lnx64.o -lrdi_simulator_kernel  -L/tools/Xilinx/Vivado/2023.2/lib/lnx64.o/../../tps/lnx64/gcc-9.3.0/bin/../lib64 -Wl,--disable-new-dtags -Wl,-rpath=/tools/Xilinx/Vivado/2023.2/lib/lnx64.o/../../tps/lnx64/gcc-9.3.0/bin/../lib64 -lrdi_xsim_systemc -std=c++11 -L/tools/Xilinx/Vivado/2023.2/lib/lnx64.o/Default  -B/tools/Xilinx/Vivado/2023.2/lib/lnx64.o/../../tps/lnx64/gcc-9.3.0/bin/../../binutils-2.37/bin/ 
+
+Done linking: "libdpi.so"

@@ -1,0 +1,13 @@
+name,value
+call,0
+modeOps,0
+UNSUPERVISED,0
+ACTIVE,2
+H_hid,32
+M_hid,128
+denNi_ih,256
+wgain,1
+bgain,1
+ewgain,0
+iwgain,0
+---

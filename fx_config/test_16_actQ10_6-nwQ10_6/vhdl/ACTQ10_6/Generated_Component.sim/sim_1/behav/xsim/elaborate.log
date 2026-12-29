@@ -1,0 +1,62 @@
+Vivado Simulator v2023.2
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+Copyright 2022-2023 Advanced Micro Devices, Inc. All Rights Reserved.
+Running: /tools/Xilinx/Vivado/2023.2/bin/unwrapped/lnx64.o/xelab --incr --debug all --relax --mt 8 --include /tools/Xilinx/Vivado/2023.2/tps/boost_1_72_0 -L xil_defaultlib -L uvm -L unisims_ver -L unimacro_ver -L secureip -sv_root . -sc_lib libdpi.so --snapshot tb_top_test_behav xil_defaultlib.tb_top_test xil_defaultlib.glbl -log elaborate.log -L xil_defaultlib 
+Using 8 slave threads.
+WARNING: [XSIM 43-3431] One or more environment variables have been detected which affect the operation of the C compiler. These are typically not set in standard installations and are not tested by AMD, however they may be appropriate for your system, so the flow will attempt to continue.  If errors occur, try running xelab with the "-mt off -v 1" switches to see more information from the C compiler. The following environment variables have been detected:
+Starting static elaboration
+Pass Through NonSizing Optimizer
+Completed static elaboration
+Starting simulation data flow analysis
+WARNING: [XSIM 43-4099] "/home/david/master_thesis/Work/Generated_Component/top_neuron_weight.v" Line 7. Module updbw(M_HID=128,DEN_NI=256) doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "/home/david/master_thesis/Work/Generated_Component/neuron_weight_components/singluar_components/bias_caclulation/bias_calc.v" Line 4. Module bias_calc(DATA_WIDTH=16,FRACTION_WIDTH=6) doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "/home/david/master_thesis/Work/Generated_Component/neuron_weight_components/singluar_components/fixed_point_log/fx_log.v" Line 4. Module fx_log(WIDTH=16) doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "/home/david/master_thesis/Work/Generated_Component/neuron_weight_components/singluar_components/neuron_weights/neuron_weight.v" Line 5. Module neuron_weights(DATA_WIDTH=16,FRACTION_WIDTH=6) doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "/home/david/master_thesis/Work/Generated_Component/neuron_weight_components/singluar_components/neuron_weights/divider.v" Line 1. Module fixed_point_divider_flex(FRAC_N=6,WIDTH_D=32,FRAC_D=12,WIDTH_R=32,FRAC_R=12) doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "/home/david/master_thesis/Work/Generated_Component/neuron_weight_components/singluar_components/fixed_point_log/fx_log.v" Line 4. Module fx_log(WIDTH=16) doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "/home/david/master_thesis/Work/Generated_Component/neuron_weight_components/singluar_components/neuron_gains/gains.v" Line 9. Module neuron_gains(DATA_WIDTH=16) doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "/home/david/master_thesis/Work/Generated_Component/top_neuron_weight.v" Line 7. Module updbw(M_HID=128,DEN_NI=256) doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "/home/david/master_thesis/Work/Generated_Component/neuron_weight_components/singluar_components/bias_caclulation/bias_calc.v" Line 4. Module bias_calc(DATA_WIDTH=16,FRACTION_WIDTH=6) doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "/home/david/master_thesis/Work/Generated_Component/neuron_weight_components/singluar_components/fixed_point_log/fx_log.v" Line 4. Module fx_log(WIDTH=16) doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "/home/david/master_thesis/Work/Generated_Component/neuron_weight_components/singluar_components/neuron_weights/neuron_weight.v" Line 5. Module neuron_weights(DATA_WIDTH=16,FRACTION_WIDTH=6) doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "/home/david/master_thesis/Work/Generated_Component/neuron_weight_components/singluar_components/neuron_weights/divider.v" Line 1. Module fixed_point_divider_flex(FRAC_N=6,WIDTH_D=32,FRAC_D=12,WIDTH_R=32,FRAC_R=12) doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "/home/david/master_thesis/Work/Generated_Component/neuron_weight_components/singluar_components/fixed_point_log/fx_log.v" Line 4. Module fx_log(WIDTH=16) doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "/home/david/master_thesis/Work/Generated_Component/neuron_weight_components/singluar_components/neuron_gains/gains.v" Line 9. Module neuron_gains(DATA_WIDTH=16) doesn't have a timescale but at least one module in design has a timescale.
+Completed simulation data flow analysis
+Time Resolution for simulation is 1ps
+Compiling package std.standard
+Compiling package std.textio
+Compiling package ieee.std_logic_1164
+Compiling package ieee.std_logic_arith
+Compiling package ieee.std_logic_unsigned
+Compiling package ieee.numeric_std
+Compiling architecture arch of entity xil_defaultlib.InputIEEE_8_23_to_8_23_comb_uid2 [inputieee_8_23_to_8_23_comb_uid2...]
+Compiling architecture arch of entity xil_defaultlib.IntAdder_25_comb_uid4 [intadder_25_comb_uid4_default]
+Compiling architecture arch of entity xil_defaultlib.RightShifter16_by_max_15_comb_uid6 [rightshifter16_by_max_15_comb_ui...]
+Compiling architecture arch of entity xil_defaultlib.TB_NFP_TO_FIXED [tb_nfp_to_fixed_default]
+Compiling architecture arch of entity xil_defaultlib.fx_normalizer [fx_normalizer_default]
+Compiling architecture arch of entity xil_defaultlib.adder [adder_default]
+Compiling architecture arch of entity xil_defaultlib.fx_resize [fx_resize_default]
+Compiling architecture arch of entity xil_defaultlib.FixHornerEvaluator_comb_uid4 [fixhornerevaluator_comb_uid4_def...]
+Compiling architecture arch of entity xil_defaultlib.log_approx [log_approx_default]
+Compiling architecture arch of entity xil_defaultlib.correction [correction_default]
+Compiling module xil_defaultlib.fx_log(WIDTH=16)
+Compiling architecture arch of entity xil_defaultlib.FX_MULT [fx_mult_default]
+Compiling architecture arch of entity xil_defaultlib.FX_MULT_RESIZE [fx_mult_resize_default]
+Compiling module xil_defaultlib.bias_calc(DATA_WIDTH=16,FRACTION...
+Compiling architecture arch of entity xil_defaultlib.FX_neuron_mult [fx_neuron_mult_default]
+Compiling module xil_defaultlib.fixed_point_divider_flex(FRAC_N=...
+Compiling architecture arch of entity xil_defaultlib.FX_neuron_resize [fx_neuron_resize_default]
+Compiling module xil_defaultlib.neuron_weights(DATA_WIDTH=16,FRA...
+Compiling architecture arch of entity xil_defaultlib.Fx_gain_add [fx_gain_add_default]
+Compiling architecture arch of entity xil_defaultlib.Fx_gain_mult [fx_gain_mult_default]
+Compiling architecture arch of entity xil_defaultlib.Fx_gain_resize [fx_gain_resize_default]
+Compiling module xil_defaultlib.neuron_gains(DATA_WIDTH=16)
+Compiling module xil_defaultlib.updbw(M_HID=128,DEN_NI=256)
+Compiling architecture arch of entity xil_defaultlib.IntAdder_16_comb_uid5 [intadder_16_comb_uid5_default]
+Compiling architecture arch of entity xil_defaultlib.Normalizer_Z_16_16_16_comb_uid7 [normalizer_z_16_16_16_comb_uid7_...]
+Compiling architecture arch of entity xil_defaultlib.TB_FIXED_TO_NFP [tb_fixed_to_nfp_default]
+Compiling architecture arch of entity xil_defaultlib.OutputIEEE_8_23_to_8_23_comb_uid2 [outputieee_8_23_to_8_23_comb_uid...]
+Compiling module xil_defaultlib.tb_top_test
+Compiling module xil_defaultlib.glbl
+Built simulation snapshot tb_top_test_behav

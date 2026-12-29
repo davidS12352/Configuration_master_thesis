@@ -1,0 +1,182 @@
+
+*** Final report ***
+Output file: flopoco.vhdl
+Combinatorial operator with approximate timings for target DummyFPGA
+|---Entity IntAdder_25_comb_uid4
+|      R: 1.240000ns
+|---Entity RightShifter16_by_max_15_comb_uid6
+|      R: 3.109231ns
+Entity TB_NFP_TO_FIXED
+   R: 3.109231ns   ov: 1.080000ns
+
+*** Final report ***
+Output file: flopoco.vhdl
+Combinatorial operator with approximate timings for target DummyFPGA
+|---Entity IntAdder_25_comb_uid4
+|      R: 1.240000ns
+|---Entity RightShifter16_by_max_15_comb_uid6
+|      R: 3.109231ns
+Entity TB_NFP_TO_FIXED
+   R: 3.109231ns   ov: 1.080000ns
+
+*** Final report ***
+Output file: flopoco.vhdl
+Combinatorial operator with approximate timings for target DummyFPGA
+|---Entity IntAdder_25_comb_uid4
+|      R: 1.240000ns
+|---Entity RightShifter16_by_max_15_comb_uid6
+|      R: 3.109231ns
+Entity TB_NFP_TO_FIXED
+   R: 3.109231ns   ov: 1.080000ns
+
+*** Final report ***
+Output file: flopoco.vhdl
+Combinatorial operator with approximate timings for target DummyFPGA
+|---Entity IntAdder_16_comb_uid5
+|      R: 1.150000ns
+|---Entity Normalizer_Z_16_16_16_comb_uid7
+|      Count: 6.190000ns   R: 6.740000ns
+Entity TB_FIXED_TO_NFP
+   O: 7.290000ns
+
+*** Final report ***
+Output file: flopoco.vhdl
+Combinatorial operator with approximate timings for target DummyFPGA
+|---Entity IntAdder_16_comb_uid5
+|      R: 1.150000ns
+|---Entity Normalizer_Z_16_16_16_comb_uid7
+|      Count: 6.190000ns   R: 6.740000ns
+Entity TB_FIXED_TO_NFP
+   O: 7.290000ns
+
+*** Final report ***
+Output file: flopoco.vhdl
+Combinatorial operator with approximate timings for target DummyFPGA
+|---Entity IntAdder_16_comb_uid5
+|      R: 1.150000ns
+|---Entity Normalizer_Z_16_16_16_comb_uid7
+|      Count: 6.190000ns   R: 6.740000ns
+Entity TB_FIXED_TO_NFP
+   O: 7.290000ns
+
+*** Final report ***
+Output file: flopoco.vhdl
+Combinatorial operator with approximate timings for target DummyFPGA
+|---Entity IntAdder_16_comb_uid5
+|      R: 1.150000ns
+|---Entity Normalizer_Z_16_16_16_comb_uid7
+|      Count: 6.190000ns   R: 6.740000ns
+Entity TB_FIXED_TO_NFP
+   O: 7.290000ns
+
+*** Final report ***
+Output file: flopoco.vhdl
+Combinatorial operator with approximate timings for target DummyFPGA
+|---Entity IntAdder_16_comb_uid5
+|      R: 1.150000ns
+|---Entity Normalizer_Z_16_16_16_comb_uid7
+|      Count: 6.190000ns   R: 6.740000ns
+Entity TB_FIXED_TO_NFP
+   O: 7.290000ns
+
+*** Final report ***
+Output file: flopoco.vhdl
+Combinatorial operator with approximate timings for target DummyFPGA
+|---Entity IntAdder_16_comb_uid5
+|      R: 1.150000ns
+|---Entity Normalizer_Z_16_16_16_comb_uid7
+|      Count: 6.190000ns   R: 6.740000ns
+Entity TB_FIXED_TO_NFP
+   O: 7.290000ns
+
+*** Final report ***
+Output file: flopoco.vhdl
+Combinatorial operator with approximate timings for target DummyFPGA
+Entity FX_MULT
+   R: 0.000000ns
+msb=31
+
+*** Final report ***
+Output file: flopoco.vhdl
+Combinatorial operator with approximate timings for target DummyFPGA
+Entity FX_MULT_RESIZE
+   R: 0.000000ns
+
+*** Final report ***
+Output file: flopoco.vhdl
+Combinatorial operator with approximate timings for target DummyFPGA
+Entity Fx_gain_add
+   R: 1.150000ns
+
+*** Final report ***
+Output file: flopoco.vhdl
+Combinatorial operator with approximate timings for target DummyFPGA
+Entity Fx_gain_add
+   R: 1.150000ns
+
+*** Final report ***
+Output file: flopoco.vhdl
+Combinatorial operator with approximate timings for target DummyFPGA
+Entity Fx_gain_mult
+   R: 0.000000ns
+msb=31
+
+*** Final report ***
+Output file: flopoco.vhdl
+Combinatorial operator with approximate timings for target DummyFPGA
+Entity Fx_gain_resize
+   R: 0.000000ns
+
+*** Final report ***
+Output file: flopoco.vhdl
+Combinatorial operator with approximate timings for target DummyFPGA
+Entity FX_neuron_mult
+   R: 0.000000ns
+msb=31
+
+*** Final report ***
+Output file: flopoco.vhdl
+Combinatorial operator with approximate timings for target DummyFPGA
+Entity FX_neuron_resize
+   R: 0.000000ns
+
+*** Final report ***
+Output file: flopoco.vhdl
+Combinatorial operator with approximate timings for target DummyFPGA
+Entity adder
+   R: 1.150000ns
+
+*** Final report ***
+Output file: flopoco.vhdl
+Combinatorial operator with approximate timings for target DummyFPGA
+Entity fx_normalizer
+   Count: 3.900000ns   R: 4.450000ns
+msb=15
+
+*** Final report ***
+Output file: flopoco.vhdl
+Combinatorial operator with approximate timings for target DummyFPGA
+Entity fx_resize
+   R: 0.000000ns
+[1;37mInfo: [0m[0;34mFixHorner.cpp[0m: Architecture parameters:
+[1;37mInfo: [0m[0;34mFixHorner.cpp[0m:   Horner step 6: YLSB=-11   SSgn=-1 SMSB= -7 SLSB=-20	 Mult size 12x12
+[1;37mInfo: [0m[0;34mFixHorner.cpp[0m:   Horner step 5: YLSB=-13   SSgn= 1 SMSB= -6 SLSB=-20	 Mult size 14x14
+[1;37mInfo: [0m[0;34mFixHorner.cpp[0m:   Horner step 4: YLSB=-14   SSgn=-1 SMSB= -5 SLSB=-20	 Mult size 15x15
+[1;37mInfo: [0m[0;34mFixHorner.cpp[0m:   Horner step 3: YLSB=-15   SSgn= 1 SMSB= -3 SLSB=-20	 Mult size 16x16
+[1;37mInfo: [0m[0;34mFixHorner.cpp[0m:   Horner step 2: YLSB=-15   SSgn=-1 SMSB= -2 SLSB=-20	 Mult size 16x18
+[1;37mInfo: [0m[0;34mFixHorner.cpp[0m:   Horner step 1: YLSB=-15   SSgn= 1 SMSB=  0 SLSB=-20	 Mult size 16x19
+[1;37mInfo: [0m[0;34mFixHorner.cpp[0m:   Horner step 0: YLSB=-15   SSgn= 1 SMSB=  1 SLSB=-20	 Mult size 16x21
+
+*** Final report ***
+Output file: flopoco.vhdl
+Combinatorial operator with approximate timings for target DummyFPGA
+|---Entity FixHornerEvaluator_comb_uid4
+|      R: 0.000000ns
+Entity log_approx
+   Y: 0.000000ns
+
+*** Final report ***
+Output file: flopoco.vhdl
+Combinatorial operator with approximate timings for target DummyFPGA
+Entity correction
+   R: 0.000000ns

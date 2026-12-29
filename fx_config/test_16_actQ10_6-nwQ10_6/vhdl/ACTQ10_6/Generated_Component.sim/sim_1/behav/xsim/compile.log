@@ -1,0 +1,54 @@
+INFO: [VRFC 10-2263] Analyzing Verilog file "/home/david/master_thesis/Work/Generated_Component/neuron_weight_components/singluar_components/bias_caclulation/bias_calc.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module bias_calc
+INFO: [VRFC 10-2263] Analyzing Verilog file "/home/david/master_thesis/Work/Generated_Component/neuron_weight_components/singluar_components/neuron_weights/divider.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module fixed_point_divider_flex
+INFO: [VRFC 10-2263] Analyzing Verilog file "/home/david/master_thesis/Work/Generated_Component/neuron_weight_components/singluar_components/fixed_point_log/fx_log.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module fx_log
+INFO: [VRFC 10-2263] Analyzing Verilog file "/home/david/master_thesis/Work/Generated_Component/neuron_weight_components/singluar_components/neuron_gains/gains.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module neuron_gains
+WARNING: [VRFC 10-2938] 'wji_stored' is already implicitly declared on line 49 [/home/david/master_thesis/Work/Generated_Component/neuron_weight_components/singluar_components/neuron_gains/gains.v:61]
+INFO: [VRFC 10-2263] Analyzing Verilog file "/home/david/master_thesis/Work/Generated_Component/neuron_weight_components/singluar_components/neuron_weights/neuron_weight.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module neuron_weights
+INFO: [VRFC 10-2263] Analyzing Verilog file "/home/david/master_thesis/Work/Generated_Component/top_neuron_weight.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module updbw
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/david/master_thesis/Work/Generated_Component/neuron_weight_testbench/tb_neuron_weight_random.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module tb_top_test
+INFO: [VRFC 10-2263] Analyzing Verilog file "/home/david/master_thesis/Work/Generated_Component/Generated_Component.sim/sim_1/behav/xsim/glbl.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module glbl
+INFO: [VRFC 10-163] Analyzing VHDL file "/home/david/master_thesis/Work/Generated_Component/neuron_weight_components/singluar_components/bias_caclulation/FX_MULT.vhdl" into library xil_defaultlib
+INFO: [VRFC 10-3107] analyzing entity 'FX_MULT'
+INFO: [VRFC 10-163] Analyzing VHDL file "/home/david/master_thesis/Work/Generated_Component/neuron_weight_components/singluar_components/bias_caclulation/FX_MULT_RESIZE.vhdl" into library xil_defaultlib
+INFO: [VRFC 10-3107] analyzing entity 'FX_MULT_RESIZE'
+INFO: [VRFC 10-163] Analyzing VHDL file "/home/david/master_thesis/Work/Generated_Component/neuron_weight_components/singluar_components/neuron_weights/FX_neuron_mult.vhdl" into library xil_defaultlib
+INFO: [VRFC 10-3107] analyzing entity 'FX_neuron_mult'
+INFO: [VRFC 10-163] Analyzing VHDL file "/home/david/master_thesis/Work/Generated_Component/neuron_weight_components/singluar_components/neuron_weights/FX_neuron_resize.vhdl" into library xil_defaultlib
+INFO: [VRFC 10-3107] analyzing entity 'FX_neuron_resize'
+INFO: [VRFC 10-163] Analyzing VHDL file "/home/david/master_thesis/Work/Generated_Component/neuron_weight_components/singluar_components/neuron_gains/Fx_gain_add.vhdl" into library xil_defaultlib
+INFO: [VRFC 10-3107] analyzing entity 'Fx_gain_add'
+INFO: [VRFC 10-163] Analyzing VHDL file "/home/david/master_thesis/Work/Generated_Component/neuron_weight_components/singluar_components/neuron_gains/Fx_gain_mult.vhdl" into library xil_defaultlib
+INFO: [VRFC 10-3107] analyzing entity 'Fx_gain_mult'
+INFO: [VRFC 10-163] Analyzing VHDL file "/home/david/master_thesis/Work/Generated_Component/neuron_weight_components/singluar_components/neuron_gains/Fx_gain_resize.vhdl" into library xil_defaultlib
+INFO: [VRFC 10-3107] analyzing entity 'Fx_gain_resize'
+INFO: [VRFC 10-163] Analyzing VHDL file "/home/david/master_thesis/Work/Generated_Component/neuron_weight_testbench/TB_FIXED_TO_NFP.vhdl" into library xil_defaultlib
+INFO: [VRFC 10-3107] analyzing entity 'IntAdder_16_comb_uid5'
+INFO: [VRFC 10-3107] analyzing entity 'Normalizer_Z_16_16_16_comb_uid7'
+INFO: [VRFC 10-3107] analyzing entity 'TB_FIXED_TO_NFP'
+INFO: [VRFC 10-163] Analyzing VHDL file "/home/david/master_thesis/Work/Generated_Component/neuron_weight_testbench/TB_NFP_TO_FIXED.vhdl" into library xil_defaultlib
+INFO: [VRFC 10-3107] analyzing entity 'IntAdder_25_comb_uid4'
+INFO: [VRFC 10-3107] analyzing entity 'RightShifter16_by_max_15_comb_uid6'
+INFO: [VRFC 10-3107] analyzing entity 'TB_NFP_TO_FIXED'
+INFO: [VRFC 10-163] Analyzing VHDL file "/home/david/master_thesis/Work/Generated_Component/neuron_weight_testbench/TB_STATIC_IEEE_TO_NFP.vhdl" into library xil_defaultlib
+INFO: [VRFC 10-3107] analyzing entity 'InputIEEE_8_23_to_8_23_comb_uid2'
+INFO: [VRFC 10-163] Analyzing VHDL file "/home/david/master_thesis/Work/Generated_Component/neuron_weight_testbench/TB_STATIC_NFP_TO_IEEE.vhdl" into library xil_defaultlib
+INFO: [VRFC 10-3107] analyzing entity 'OutputIEEE_8_23_to_8_23_comb_uid2'
+INFO: [VRFC 10-163] Analyzing VHDL file "/home/david/master_thesis/Work/Generated_Component/neuron_weight_components/singluar_components/fixed_point_log/adder.vhdl" into library xil_defaultlib
+INFO: [VRFC 10-3107] analyzing entity 'adder'
+INFO: [VRFC 10-163] Analyzing VHDL file "/home/david/master_thesis/Work/Generated_Component/neuron_weight_components/singluar_components/fixed_point_log/correction.vhdl" into library xil_defaultlib
+INFO: [VRFC 10-3107] analyzing entity 'correction'
+INFO: [VRFC 10-163] Analyzing VHDL file "/home/david/master_thesis/Work/Generated_Component/neuron_weight_components/singluar_components/fixed_point_log/fx_normalizer.vhdl" into library xil_defaultlib
+INFO: [VRFC 10-3107] analyzing entity 'fx_normalizer'
+INFO: [VRFC 10-163] Analyzing VHDL file "/home/david/master_thesis/Work/Generated_Component/neuron_weight_components/singluar_components/fixed_point_log/fx_resize.vhdl" into library xil_defaultlib
+INFO: [VRFC 10-3107] analyzing entity 'fx_resize'
+INFO: [VRFC 10-163] Analyzing VHDL file "/home/david/master_thesis/Work/Generated_Component/neuron_weight_components/singluar_components/fixed_point_log/log_approx.vhdl" into library xil_defaultlib
+INFO: [VRFC 10-3107] analyzing entity 'FixHornerEvaluator_comb_uid4'
+INFO: [VRFC 10-3107] analyzing entity 'log_approx'
