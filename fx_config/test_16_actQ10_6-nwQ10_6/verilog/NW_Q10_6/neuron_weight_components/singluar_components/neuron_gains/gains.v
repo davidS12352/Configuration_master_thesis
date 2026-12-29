@@ -1,5 +1,5 @@
 // fp2bin wE wF number for conversion  make sure to use same as in testbench
-`define WGAIN  16'h0100 // 1.0
+`define WGAIN  16'h0040 // 1.0
 `define EWGAIN 16'h0000
 `define IWGAIN 16'h0000
 
@@ -25,7 +25,6 @@ module neuron_gains #(
     /* Registers, for the pipeline stages */
     reg [15:0] gain_stored;
     reg        gain_stored_valid;
-    reg [15:0] wji_stored;
 
 
     wire [15:0] gain_negative;
@@ -57,6 +56,9 @@ module neuron_gains #(
     );
 
 
+
+  
+    reg [15:0] wji_stored;
     reg wji_stored_valid;
     assign wji_modified_out_valid = gain_stored_valid;
 

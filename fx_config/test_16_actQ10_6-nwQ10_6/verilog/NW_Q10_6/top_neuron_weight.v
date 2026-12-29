@@ -1,5 +1,5 @@
 `define DATA_WIDTH      16
-`define FRACTION_WIDTH  8
+`define FRACTION_WIDTH  6
 `define ACTIVE          2
 `define EPSILON         16'h0001
 

@@ -1,5 +1,5 @@
 
-`define BGAIN 16'h0100 // 1
+`define BGAIN 16'h0040 // 1
 
 module bias_calc #(
     parameter DATA_WIDTH = 32,

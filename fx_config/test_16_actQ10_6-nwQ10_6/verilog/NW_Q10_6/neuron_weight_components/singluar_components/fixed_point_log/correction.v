@@ -1,5 +1,5 @@
 // Converted from VHDL: correction.vhdl
-// Tool: Cadence Genus (vhdl2verilog.sh), 2026-12-28 19:06
+// Tool: Cadence Genus (vhdl2verilog.sh), 2026-12-29 21:41
 
 
 
@@ -988,9 +988,10 @@ module correction(X, Y, A, R);
   wire n_10, n_11, n_12, n_13, n_14, n_15, n_16, n_17;
   wire n_18, n_19;
   correction_add_signed add_61_12(.A ({A[15], A[15], A[15], A[15], A[15], A[15],
-       A[15], A[15:5]}), .B ({Pfull[19], Pfull[19], Pfull[19],
-       Pfull[19:5]}), .Z ({n_19, n_18, n_17, n_16, n_15, n_14, n_13,
-       n_12, n_11, n_10, n_9, n_8, n_7, n_6, n_5, n_4, n_3, n_2}));
+       A[15], A[15], A[15], A[15:7]}), .B ({Pfull[19], Pfull[19],
+       Pfull[19], Pfull[19], Pfull[19], Pfull[19:7]}), .Z ({n_19, n_18,
+       n_17, n_16, n_15, n_14, n_13, n_12, n_11, n_10, n_9, n_8, n_7,
+       n_6, n_5, n_4, n_3, n_2}));
   correction_add_signed_2 add_61_18(.A ({n_19, n_18, n_17, n_16, n_15, n_14, n_13,
        n_12, n_11, n_10, n_9, n_8, n_7, n_6, n_5, n_4, n_3, n_2}), .B
        (2'b1), .Z ({R, Sum[1:0]}));

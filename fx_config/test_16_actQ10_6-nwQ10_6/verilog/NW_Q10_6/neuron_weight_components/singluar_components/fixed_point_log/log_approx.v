@@ -1,5 +1,5 @@
 // Converted from VHDL: log_approx.vhdl
-// Tool: Cadence Genus (vhdl2verilog.sh), 2026-12-28 19:07
+// Tool: Cadence Genus (vhdl2verilog.sh), 2026-12-29 21:42
 
 
 

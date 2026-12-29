@@ -1,9 +1,9 @@
-// Converted from VHDL: FX_MULT.vhdl
-// Tool: Cadence Genus (vhdl2verilog.sh), 2026-12-28 19:06
+// Converted from VHDL: Fx_gain_mult.vhdl
+// Tool: Cadence Genus (vhdl2verilog.sh), 2026-12-29 21:41
 
 
 
-module FX_MULT_mult_signed(A, B, Z);
+module Fx_gain_mult_mult_signed(A, B, Z);
   input [15:0] A, B;
   output [31:0] Z;
   wire [15:0] A, B;
@@ -1775,11 +1775,11 @@ module FX_MULT_mult_signed(A, B, Z);
   not g1723 (Z[31], n_1641);
 endmodule
 
-module FX_MULT(X, Y, R);
+module Fx_gain_mult(X, Y, R);
   input [15:0] X, Y;
   output [31:0] R;
   wire [15:0] X, Y;
   wire [31:0] R;
-  FX_MULT_mult_signed mul_46_12(.A (X), .B (Y), .Z (R));
+  Fx_gain_mult_mult_signed mul_46_12(.A (X), .B (Y), .Z (R));
 endmodule
 
