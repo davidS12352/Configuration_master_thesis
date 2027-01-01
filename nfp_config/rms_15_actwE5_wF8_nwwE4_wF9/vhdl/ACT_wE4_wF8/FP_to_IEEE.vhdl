@@ -1,0 +1,64 @@
+--------------------------------------------------------------------------------
+--                                 FP_to_IEEE
+--                     (OutputIEEE_5_8_to_6_9_comb_uid2)
+-- VHDL generated for Kintex7 @ 0MHz
+-- This operator is part of the Infinite Virtual Library FloPoCoLib
+-- All rights reserved 
+-- Authors: F. Ferrandi  (2009-2012)
+--------------------------------------------------------------------------------
+-- combinatorial
+-- Clock period (ns): inf
+-- Target frequency (MHz): 0
+-- Input signals: X
+-- Output signals: R
+--  approx. input signal timings: X: 0.000000ns
+--  approx. output signal timings: R: 0.129000ns
+
+library ieee;
+use ieee.std_logic_1164.all;
+use ieee.std_logic_arith.all;
+use ieee.std_logic_unsigned.all;
+library std;
+use std.textio.all;
+library work;
+
+entity FP_to_IEEE is
+    port (X : in  std_logic_vector(5+8+2 downto 0);
+          R : out  std_logic_vector(15 downto 0)   );
+end entity;
+
+architecture arch of FP_to_IEEE is
+signal fracX :  std_logic_vector(7 downto 0);
+   -- timing of fracX: 0.000000ns
+signal exnX :  std_logic_vector(1 downto 0);
+   -- timing of exnX: 0.000000ns
+signal expX :  std_logic_vector(5 downto 0);
+   -- timing of expX: 0.043000ns
+signal sX :  std_logic;
+   -- timing of sX: 0.043000ns
+signal expZero :  std_logic;
+   -- timing of expZero: 0.086000ns
+signal fracR :  std_logic_vector(8 downto 0);
+   -- timing of fracR: 0.129000ns
+signal expR :  std_logic_vector(5 downto 0);
+   -- timing of expR: 0.086000ns
+begin
+   fracX  <= X(7 downto 0);
+   exnX  <= X(15 downto 14);
+   expX  <= X(12) & not X(12) & X(11 downto 8);
+   sX  <= X(13) when (exnX = "01" or exnX = "10" or exnX = "00") else '0';
+   expZero  <= '1' when expX = (4 downto 0 => '0') else '0';
+   -- since we have one more exponent value than IEEE (field 0...0, value emin-1),
+   -- we can represent subnormal numbers whose mantissa field begins with a 1
+   fracR <= 
+      "000000000" when (exnX = "00") else
+      '1' & fracX(7 downto 0) & "" when (expZero = '1' and exnX = "01") else
+      fracX  & "0" when (exnX = "01") else
+      "00000000" & exnX(0);
+   expR <=  
+      (5 downto 0 => '0') when (exnX = "00") else
+      expX when (exnX = "01") else 
+      (5 downto 0 => '1');
+   R <= sX & expR & fracR; 
+end architecture;
+
